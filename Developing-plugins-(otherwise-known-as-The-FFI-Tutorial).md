@@ -1,7 +1,7 @@
 To develop a plugin, you will need to have (at least) some experience with FFI in (again, at least) Rust.<br/>
 If you don't know what any of this means, or if someone linked you here, go ahead and download the plugin and throw it into a directory named `plugins`. The plugins directory should have come with xrd itself. xrd will then automatically detect the plugin on next launch.<br/>
 <br/>
-## PREPARING THE ~~KRABBY PATTY~~ PLUGIN
+## PREPARING THE KRABBY PATTY.. I MEAN PLUGIN
 If you're here for developing plugins, great!<br/>
 If not, STOP HERE, DO NOT PASS GO, DO NOT COLLECT $200, AND<br/>
 **MOST DEFINITELY** DO NOT FILE ISSUES ABOUT SOMEONE ELSE'S PLUGIN IN THIS REPOSITORY.<br/>
